@@ -1,0 +1,16 @@
+TV Remote FZ 1.1.2 - modificacion experimental
+================================================
+
+Cambio:
+- Se agrega "Busqueda automatica" al listado de modelos de cada marca.
+- Al seleccionarla, recorre los perfiles de esa marca.
+- Busca una señal Power por perfil y la transmite una vez.
+- Espera aproximadamente un segundo entre perfiles.
+- BACK detiene la busqueda.
+- Elimina el archivo temporal del perfil despues de probarlo.
+
+Limitaciones:
+- No detecta automaticamente que el televisor se encendio.
+- Solo busca dentro de la marca seleccionada.
+- No se ha compilado ni probado en hardware.
+- No incluye archivo .fap instalable.
